@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Software Development Apprentice
+Hello, my name is Randy Jose Perez Molina, I am a systems technician and a software development apprentice, with basic knowledge of HTML and CSS and live in Barranquilla.
 <!--
 **randyperezm/randyperezm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
